@@ -7,12 +7,22 @@ __pycache__/
 # Editor
 .vscode/
 
-# Dataset — do NOT upload the images
+# Datasets: do NOT upload the images
 aircraft-skin-defects-merged-final*/
 concrete-dataset/
 data/
 
-# Course admin / private notes — not for the public repo
+# Caches and generated outputs
+.pred_cache/
+out_aircraft/
+results_box/
+results_boxiou/
+results_image/
+roi_preview/
+stage3_preview/
+*.zip
+
+# Course admin / private notes: not for the public repo
 ADIPProjectGuidelinesSheet.pdf
 ADIPProjectRubrics.pdf
 crack-segmentation-timeline.md
