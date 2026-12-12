@@ -1,0 +1,94 @@
+{
+ "image": "0039_train.jpg",
+ "original_file": "IMG_20230512_125111_jpg.rf.96688b8702dfcf6e2ff7a54c1f5c37c0.jpg",
+ "split": "train",
+ "burst": 11,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1508,
+     1446
+    ],
+    [
+     1600,
+     1442
+    ],
+    [
+     1705,
+     1439
+    ],
+    [
+     1745,
+     1518
+    ],
+    [
+     1679,
+     1505
+    ],
+    [
+     1600,
+     1495
+    ],
+    [
+     1534,
+     1472
+    ]
+   ],
+   "box": 44
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1238,
+     1413
+    ],
+    [
+     1297,
+     1403
+    ],
+    [
+     1403,
+     1393
+    ],
+    [
+     1468,
+     1407
+    ],
+    [
+     1508,
+     1446
+    ]
+   ],
+   "width_px": 8,
+   "box": 44
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1903,
+     1795
+    ],
+    [
+     1929,
+     1861
+    ],
+    [
+     1955,
+     1926
+    ]
+   ],
+   "width_px": 10,
+   "box": 44
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "44": "only the opened tear and the slit at its lower end; the long fold edge between them is left out"
+ }
+}

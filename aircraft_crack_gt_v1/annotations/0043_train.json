@@ -1,0 +1,45 @@
+{
+ "image": "0043_train.jpg",
+ "original_file": "IMG_20230512_125009_jpg.rf.aa1463915f59a8929081d8f40275ad8d.jpg",
+ "split": "train",
+ "burst": 10,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     807,
+     2092
+    ],
+    [
+     896,
+     2083
+    ],
+    [
+     966,
+     2092
+    ],
+    [
+     1019,
+     2136
+    ],
+    [
+     1072,
+     2172
+    ],
+    [
+     1143,
+     2189
+    ]
+   ],
+   "width_px": 10,
+   "box": 48
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "48": "only the short crack at the lower right is visible; rest of box blank"
+ }
+}

@@ -1,21 +1,20 @@
 """Segmentation metrics for binary crack masks.
 
-Every function takes two masks (predicted, ground-truth). Any non-zero pixel is
-treated as foreground (crack), so 0/255 PNG masks and 0/1 arrays both work.
+One definition, shared by every evaluation script (import this; never copy it).
 
-Empty-case convention: when a metric would be 0/0 it returns 1.0 (two empty masks
-agree perfectly; nothing predicted and nothing to find is "correct").
+Overlap (Dice, IoU) is reported strict, at tolerance 0.
+Boundary metrics (precision, recall, F1) use a pixel tolerance: a predicted pixel
+within `tolerance` px of the mask counts as correct, and a mask pixel within
+`tolerance` px of a prediction counts as found. Precision and recall are measured
+from opposite sides, so at tolerance > 0 F1 does NOT equal Dice -- that is correct,
+not a bug.
 
-`tolerance` (pixels): thin cracks are penalised harshly by strict pixel overlap
-(a 1-px offset, or a thin prediction vs a thick annotation band, zeroes the match
-even when the crack is found). With tolerance > 0, a predicted pixel within
-`tolerance` px of a GT pixel counts as correct, and a GT pixel within `tolerance`
-px of a prediction counts as found. This is standard in crack-segmentation papers.
-Always report strict (tolerance=0) alongside tolerant numbers.
+clDice is the centreline (topology) score.
+Empty-case convention: a 0/0 metric returns 1.0.
 """
-
 import numpy as np
 from scipy import ndimage
+from skimage.morphology import skeletonize
 
 
 def _binary(m):
@@ -28,72 +27,80 @@ def _disk(radius):
 
 
 def confusion(pred, gt, tolerance=0):
-    """Return (tp, fp, fn) pixel counts.
-
-    tolerance=0 is exact overlap. tolerance>0 forgives offsets up to that many px:
-    tp/fp are judged from the prediction side against a dilated GT, fn from the GT
-    side against a dilated prediction.
-    """
+    # (tp, fp, fn); used by the overlap metrics only
     p, g = _binary(pred), _binary(gt)
     if p.shape != g.shape:
         raise ValueError(f"shape mismatch: pred {p.shape} vs gt {g.shape}")
-
     if tolerance <= 0:
-        tp = int(np.sum(p & g))
-        fp = int(np.sum(p & ~g))
-        fn = int(np.sum(~p & g))
-        return tp, fp, fn
-
+        return int(np.sum(p & g)), int(np.sum(p & ~g)), int(np.sum(~p & g))
     se = _disk(tolerance)
     g_near = ndimage.binary_dilation(g, structure=se)
     p_near = ndimage.binary_dilation(p, structure=se)
-    tp = int(np.sum(p & g_near))      # predicted pixels close to some GT
-    fp = int(np.sum(p & ~g_near))     # predicted pixels far from any GT
-    fn = int(np.sum(g & ~p_near))     # GT pixels with no prediction nearby
-    return tp, fp, fn
+    return int(np.sum(p & g_near)), int(np.sum(p & ~g_near)), int(np.sum(g & ~p_near))
 
 
 def dice(pred, gt, tolerance=0):
     tp, fp, fn = confusion(pred, gt, tolerance)
-    denom = 2 * tp + fp + fn
-    return 1.0 if denom == 0 else 2 * tp / denom
+    d = 2 * tp + fp + fn
+    return 1.0 if d == 0 else 2 * tp / d
 
 
 def iou(pred, gt, tolerance=0):
     tp, fp, fn = confusion(pred, gt, tolerance)
-    denom = tp + fp + fn
-    return 1.0 if denom == 0 else tp / denom
+    d = tp + fp + fn
+    return 1.0 if d == 0 else tp / d
 
 
 def precision(pred, gt, tolerance=0):
-    tp, fp, fn = confusion(pred, gt, tolerance)
-    return 1.0 if tp + fp == 0 else tp / (tp + fp)
+    # predicted pixels within tolerance of the mask, over all predicted pixels
+    p, g = _binary(pred), _binary(gt)
+    p_total = int(np.sum(p))
+    if p_total == 0:
+        return 1.0
+    g_near = ndimage.binary_dilation(g, _disk(tolerance)) if tolerance > 0 else g
+    return int(np.sum(p & g_near)) / p_total
 
 
 def recall(pred, gt, tolerance=0):
-    tp, fp, fn = confusion(pred, gt, tolerance)
-    return 1.0 if tp + fn == 0 else tp / (tp + fn)
+    # mask pixels within tolerance of a prediction, over all mask pixels
+    p, g = _binary(pred), _binary(gt)
+    g_total = int(np.sum(g))
+    if g_total == 0:
+        return 1.0
+    p_near = ndimage.binary_dilation(p, _disk(tolerance)) if tolerance > 0 else p
+    return int(np.sum(g & p_near)) / g_total
 
 
 def f1(pred, gt, tolerance=0):
-    p, r = precision(pred, gt, tolerance), recall(pred, gt, tolerance)
-    return 0.0 if p + r == 0 else 2 * p * r / (p + r)
+    pr, rc = precision(pred, gt, tolerance), recall(pred, gt, tolerance)
+    return 0.0 if pr + rc == 0 else 2 * pr * rc / (pr + rc)
 
 
-def evaluate(pred, gt, tolerance=0):
-    """All five metrics for one image, as a dict."""
+def cldice(pred, gt):
+    # skeletonise each mask, measure how much of each centreline lands in the other mask
+    p, g = _binary(pred), _binary(gt)
+    sp, sg = skeletonize(p), skeletonize(g)
+    tprec = 1.0 if sp.sum() == 0 else float((sp & g).sum() / sp.sum())
+    tsens = 1.0 if sg.sum() == 0 else float((sg & p).sum() / sg.sum())
+    return 0.0 if tprec + tsens == 0 else 2 * tprec * tsens / (tprec + tsens)
+
+
+def evaluate(pred, gt, tolerance=2):
+    # strict overlap + tolerant boundary metrics + clDice, in one dict
     return {
         "dice": dice(pred, gt, tolerance),
         "iou": iou(pred, gt, tolerance),
         "precision": precision(pred, gt, tolerance),
         "recall": recall(pred, gt, tolerance),
         "f1": f1(pred, gt, tolerance),
+        "dice_strict": dice(pred, gt, 0),
+        "iou_strict": iou(pred, gt, 0),
+        "cldice": cldice(pred, gt),
     }
 
 
 def evaluate_many(per_image):
-    """Mean of each metric over a list of evaluate() dicts."""
     if not per_image:
         raise ValueError("no results to average")
-    keys = ["dice", "iou", "precision", "recall", "f1"]
+    keys = list(per_image[0].keys())
     return {k: float(np.mean([r[k] for r in per_image])) for k in keys}

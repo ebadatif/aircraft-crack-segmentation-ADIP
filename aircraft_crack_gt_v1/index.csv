@@ -1,0 +1,139 @@
+file,original_file,split,burst,boxes_traced,boxes_skipped,crack_pixels,low_confidence,note
+0000_train.jpg,IMG_20230512_131510_jpg.rf.8077a8e3458af0292190368689da171b.jpg,train,16,2,0,36048,no,
+0001_train.jpg,IMG_20230511_104205_jpg.rf.a822e8ee9ecdb8649b51b831b95a5ec8.jpg,train,5,1,0,73302,no,
+0002_train.jpg,IMG_20230513_103849_jpg.rf.b24939cbe8df19dfe6aaa3b3ed18caac.jpg,train,31,1,0,24683,no,
+0003_train.jpg,IMG_20230513_103851_jpg.rf.6490df23d43a36e13d05cf91cdcbb3e2.jpg,train,31,1,0,17125,no,
+0004_train.jpg,IMG_20230512_124857_jpg.rf.fa8f3ed134a9910a1f33992edd0637ed.jpg,train,10,1,0,142131,no,
+0005_train.jpg,IMG_20230513_103958_jpg.rf.bb549b45399e26073c3aab44e827215c.jpg,train,31,1,0,19782,no,
+0006_train.jpg,IMG_20230513_103859_jpg.rf.da1b82c5f1a92479231aeae8f358be5e.jpg,train,31,1,0,15345,no,
+0007_train.jpg,IMG_20230512_125012_jpg.rf.621e310fd030e9cab5cc9aea0253a6b7.jpg,train,10,1,0,150335,no,
+0008_train.jpg,IMG_20230512_124845_jpg.rf.5a36b6452bd61c79f9cc14b9bd786859.jpg,train,10,1,0,153527,no,
+0009_train.jpg,IMG_20230512_124838_jpg.rf.9892e1e686e47a8824ccc9ed8a80196c.jpg,train,10,1,0,119240,no,
+0010_valid.jpg,IMG_20230513_103846_jpg.rf.3c7a151759a23e7399b3b6abb0a4f4a0.jpg,valid,31,1,0,16609,no,
+0011_train.jpg,IMG_20230511_104210_jpg.rf.1b193f7a0ec2570c3ed4dbccfb91d6f0.jpg,train,5,1,0,83205,no,
+0012_train.jpg,IMG_20230512_124903_jpg.rf.1d28b7b0a46a67bcb0edb33ae3c9ab6a.jpg,train,10,1,0,114951,no,
+0013_valid.jpg,IMG_20230512_124827_jpg.rf.c53056b46f05f6f9c1ea6c5de8b376d9.jpg,valid,10,1,0,36333,no,
+0014_train.jpg,IMG_20230512_124820_jpg.rf.47fab11e421b62ea842095c9e7898497.jpg,train,10,1,0,38040,no,
+0015_train.jpg,IMG_20230512_124943_jpg.rf.fad3c29a158374dfbd25a9625d03f131.jpg,train,10,1,0,35692,no,
+0017_test.jpg,IMG_20230513_103849_jpg.rf.fc1b34930421199c321af4f183c3b887.jpg,test,31,1,0,22536,no,
+0018_train.jpg,IMG_20230513_103958_jpg.rf.ade028bf44534341d59a6b27512cb4b9.jpg,train,31,1,0,23356,no,
+0019_train.jpg,IMG_20230512_124907_jpg.rf.45fe05d26f31795667584492091345a9.jpg,train,10,1,0,80984,no,
+0020_test.jpg,IMG_20230512_131503_jpg.rf.daef226bb0c51524c9e9f27430a4b1f5.jpg,test,16,2,0,19803,no,
+0021_train.jpg,IMG_20230512_131506_jpg.rf.0c09073b0dfd48f41d7db4a52a2eb82e.jpg,train,16,2,0,19661,no,
+0022_train.jpg,IMG_20230513_103902_jpg.rf.58d3b5c84a6e36e8a0052f3c8fcbe730.jpg,train,31,1,0,14786,no,
+0023_train.jpg,IMG_20230513_103920_jpg.rf.79272b67771702de07ae6d0f08797e8d.jpg,train,31,1,0,13371,no,
+0024_train.jpg,IMG_20230513_095223_jpg.rf.d3968c7f34e941c06f161c83a650dad8.jpg,train,17,1,0,319393,no,
+0025_train.jpg,IMG_20230513_103917_jpg.rf.6f02b942eb77da099b5c98ca599080ad.jpg,train,31,1,0,14150,no,
+0027_train.jpg,IMG_20230513_095223_jpg.rf.d2cafe3d49b7010065c5225c9dabce06.jpg,train,17,1,0,335542,no,
+0029_train.jpg,IMG_20230511_104647_jpg.rf.18635a2b81d6877547910396dbe6b1b5.jpg,train,6,1,1,29205,no,
+0030_train.jpg,IMG_20230511_104214_jpg.rf.604b779bdab2498fe625007559f3537e.jpg,train,5,2,0,38533,yes,blurry; lower half of the line is a guess; torn edge next to missing paint; upper slit uncertain
+0031_train.jpg,IMG_20230511_102354_jpg.rf.61cd0ba09733e1af68b9149694e89fdc.jpg,train,2,1,0,96742,yes,paint-layer crack with exposed primer; band edges approximate
+0032_train.jpg,IMG_20230511_102347_jpg.rf.7405f0a5074c8fc5bbd134b25d604fd8.jpg,train,2,1,0,89100,yes,paint-layer crack with exposed primer; band edges approximate
+0033_train.jpg,IMG_20230512_124824_jpg.rf.23f2cf4ddfc8db75695985182c63ea29.jpg,train,10,1,0,32967,no,
+0034_train.jpg,IMG_20230511_103804_jpg.rf.144ea3b8629962c90d92b216743b4dc7.jpg,train,4,1,0,36611,no,
+0035_train.jpg,IMG_20230513_103902_jpg.rf.92ed394ebe4b84a15d2b256f4737c68d.jpg,train,31,1,0,15070,no,
+0036_train.jpg,IMG_20230512_124830_jpg.rf.a659f5d64860cf382128879312e370dc.jpg,train,10,1,0,160295,no,
+0037_train.jpg,IMG_20230513_103859_jpg.rf.16f9422488a33bb03d5eb8f8f4a555f3.jpg,train,31,1,0,14743,no,
+0038_valid.jpg,IMG_20230513_100213_jpg.rf.36a630a90e9f42ad4dc6bbe132b07dd1.jpg,valid,23,1,0,67269,no,
+0039_train.jpg,IMG_20230512_125111_jpg.rf.96688b8702dfcf6e2ff7a54c1f5c37c0.jpg,train,11,1,0,15395,yes,only the opened tear and the slit at its lower end; the long fold edge between them is left out
+0040_valid.jpg,IMG_20230513_103851_jpg.rf.06d4df49eafd2cc37f8948ffb46074ba.jpg,valid,31,1,0,16761,no,
+0041_train.jpg,IMG_20230513_095957_jpg.rf.896f422138ee85ee99bfb043ffc9587e.jpg,train,21,1,0,22680,no,
+0043_train.jpg,IMG_20230512_125009_jpg.rf.aa1463915f59a8929081d8f40275ad8d.jpg,train,10,1,0,4108,yes,only the short crack at the lower right is visible; rest of box blank
+0044_valid.jpg,IMG_20230513_095203_jpg.rf.bc47ea826488f907a7cb86602eabefd2.jpg,valid,17,1,0,271470,no,
+0045_train.jpg,IMG_20230512_125523_jpg.rf.a120d05535d4606b971108307f2737b8.jpg,train,12,1,0,93843,yes,"large torn opening; boundary follows the torn skin edge, inner structure counted as opening"
+0046_valid.jpg,IMG_20230512_125016_jpg.rf.92fc7c68d9066dc017a7ed1464859395.jpg,valid,10,1,0,56127,no,
+0047_train.jpg,IMG_20230512_125520_jpg.rf.ea2a8f28f2ba288336cc0c0d5a9a4185.jpg,train,12,1,0,146763,no,
+0048_train.jpg,IMG_20230512_124953_jpg.rf.bff53c91ecfc8ce78b74e7613f0f9b3e.jpg,train,10,1,0,28866,no,
+0049_train.jpg,IMG_20230513_095813_jpg.rf.d3c8113c02ad288e8384be8ab9865241.jpg,train,20,1,0,157147,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0050_train.jpg,IMG_20230512_131458_jpg.rf.5b1fe20d09bb3cf5507571a1b162ac1c.jpg,train,16,2,0,18139,no,
+0051_test.jpg,IMG_20230513_095207_jpg.rf.57e8d007f2419cd12b15a0e9b3979291.jpg,test,17,1,0,220610,no,
+0052_train.jpg,IMG_20230511_101049_jpg.rf.2bc90b713f69ebe34301683926585abf.jpg,train,0,1,0,153032,yes,"corrosion hole; only the dark opening is marked, rust band left out"
+0053_valid.jpg,IMG_20230513_095818_jpg.rf.7e6ead8cba05f1ded8fa63801a1fb1e1.jpg,valid,20,1,0,139651,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0054_train.jpg,IMG_20230512_131456_jpg.rf.c7571135f174e7cc4a284ee982138c75.jpg,train,16,2,0,17025,no,
+0056_train.jpg,IMG_20230513_095203_jpg.rf.74c5650964525dcaa63ddd455417d18d.jpg,train,17,1,0,247173,no,
+0057_train.jpg,IMG_20230512_124935_jpg.rf.73033fff7efaffb15481d49e0d352320.jpg,train,10,1,0,58390,no,
+0058_train.jpg,IMG_20230513_103846_jpg.rf.7701bf0c91bd9cb92b6f60b0fb5adf7d.jpg,train,31,1,0,15349,no,
+0059_train.jpg,IMG_20230513_102448_jpg.rf.b860d0316b9a9a9dd8cc107286e50a3c.jpg,train,29,1,0,5123,yes,split skin edge seen edge-on; only the split line between the two layers is marked
+0060_train.jpg,IMG_20230513_095952_jpg.rf.b58efc95b87df1389ac1a607429f15fd.jpg,train,21,1,0,28615,yes,corrosion pits joined by a crack; pits and crack both marked
+0061_train.jpg,IMG_20230513_102443_jpg.rf.1507d3d8e0706a5bd9cd307c05923b71.jpg,train,29,1,0,15155,yes,"gap under a lifted, torn skin edge; marked as a band of fixed width"
+0062_train.jpg,IMG_20230512_124909_jpg.rf.d6cd50e9eb9701be215ecf9b2a7b774e.jpg,train,10,1,0,44676,no,
+0063_train.jpg,IMG_20230513_103950_jpg.rf.b3ae82ab59bf7efbca138d241c6a0e81.jpg,train,31,1,0,10850,no,
+0064_train.jpg,IMG_20230511_105526_jpg.rf.066f8cf18917ca19a0d0f6afcb5aa2ec.jpg,train,7,1,0,22241,yes,"paint-layer tear; the two dark slit edges are marked, the pale peeled strip between them is not"
+0065_train.jpg,IMG_20230512_131345_jpg.rf.727571381dbb68413a642cc78ae9f695.jpg,train,15,2,0,15682,no,
+0066_train.jpg,IMG_20230512_125503_jpg.rf.a9adc6339428da62eb0c919763c82648.jpg,train,12,1,0,128204,no,
+0067_train.jpg,IMG_20230513_102456_jpg.rf.df2fe729a578e55f12f32253cbc21165.jpg,train,29,1,0,4626,yes,split skin edge seen edge-on; only the split line between the two layers is marked
+0068_train.jpg,IMG_20230513_095836_jpg.rf.9d6f6602f9e195a397c8bd866c380ac2.jpg,train,20,1,0,87643,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0069_train.jpg,IMG_20230512_124835_jpg.rf.f3aadeeea8cf6794829e9d697a8a5001.jpg,train,10,1,0,78152,no,
+0070_train.jpg,IMG_20230513_095957_jpg.rf.d125099ba52c53866fb520dffc6699d3.jpg,train,21,1,0,28536,yes,corrosion pits joined by a crack; pits and crack both marked
+0072_train.jpg,IMG_20230512_124235_jpg.rf.0fa88c678cfbe8c109332c2b458f1263.jpg,train,9,1,0,47940,yes,dark torn opening only; the deep cavity below it is left out
+0073_train.jpg,IMG_20230513_100134_jpg.rf.d600863e38e65af257d91595bb2ca6be.jpg,train,22,1,0,71474,yes,dark gap between skin edges; could be a panel gap rather than a crack
+0074_train.jpg,IMG_20230512_131518_jpg.rf.dfbafb404df1d8f5dc0d32e975ab3efc.jpg,train,16,2,0,13105,no,
+0075_train.jpg,IMG_20230512_124916_jpg.rf.61fa4bdf4cf6250c906fa70486788357.jpg,train,10,1,0,36539,no,
+0076_train.jpg,IMG_20230513_100513_jpg.rf.a85ffa32a1cc732e7228d02a4bb17019.jpg,train,25,1,0,110021,no,
+0078_test.jpg,IMG_20230511_103808_jpg.rf.99ae0616a4e0ed86bd90cfb98f150258.jpg,test,4,1,0,29076,no,
+0079_train.jpg,IMG_20230513_095218_jpg.rf.3e3e4e28b1e17acf3ddcc1b06e7c2ee3.jpg,train,17,1,0,103045,yes,"corrosion hole; dark opening marked, rust rim left out"
+0080_train.jpg,IMG_20230512_125115_jpg.rf.186f2efddaf96d363ff0345ebcf79cfb.jpg,train,11,1,0,13307,yes,opened tear plus its lower slit; fold edge between them left out
+0081_train.jpg,IMG_20230513_095213_jpg.rf.70dee5453480030cf44b3aafed485eb0.jpg,train,17,1,0,142394,no,
+0082_train.jpg,IMG_20230513_095207_jpg.rf.a6f0e8a8a954f56eca3c330ef21c6386.jpg,train,17,1,0,192555,yes,"corrosion hole; dark opening marked, rust rim left out"
+0083_train.jpg,IMG_20230513_100011_jpg.rf.34cb2ebbe5d1f9607f2c9a8849875aee.jpg,train,21,1,0,22911,yes,corrosion pits joined by a crack; pits and crack both marked
+0084_valid.jpg,IMG_20230512_125516_jpg.rf.a5faf6d2a7d86e65c00e81eb8854476a.jpg,valid,12,1,0,54322,no,
+0085_train.jpg,IMG_20230513_103931_jpg.rf.e4029614be3225e5c63e4f091e3b60e1.jpg,train,31,1,0,7906,no,
+0086_train.jpg,IMG_20230513_100209_jpg.rf.8c8c68f1ef69e2d7a3cd0ff12cfb3724.jpg,train,23,1,0,19692,no,
+0087_valid.jpg,IMG_20230513_102826_jpg.rf.695c5d5c188daabe8f4d0355d8a56ba9.jpg,valid,30,1,0,39836,yes,opening under a peeled flap; only the dark opening and the crack below it are marked
+0088_train.jpg,IMG_20230513_103917_jpg.rf.a4948b962e9ae5e579479b79851983f5.jpg,train,31,1,0,14062,no,
+0089_train.jpg,IMG_20230513_100215_jpg.rf.dafeb183d96a5c96b9c2562f91d8a52b.jpg,train,23,1,0,29322,no,
+0090_train.jpg,IMG_20230513_095818_jpg.rf.fd6882f045ab6a487cd7a11a289469d2.jpg,train,20,1,0,150991,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0092_valid.jpg,IMG_20230513_095813_jpg.rf.dd04426e957c9ed9b4be9125de2a45e2.jpg,valid,20,1,0,155171,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0093_train.jpg,IMG_20230512_121137_jpg.rf.25351885b71eb74b95eb7f49094d27ee.jpg,train,8,1,0,72802,yes,"dark gap along a torn, corroded edge; boundary approximate"
+0094_train.jpg,IMG_20230513_095952_jpg.rf.126b1d02dcaad3598cac3a41b3b7e338.jpg,train,21,1,0,22673,yes,corrosion pits joined by a crack; pits and crack both marked
+0095_test.jpg,IMG_20230513_103925_jpg.rf.cea35e3360adff4accce9a208e6073cb.jpg,test,31,1,0,7809,no,
+0096_train.jpg,IMG_20230513_102501_jpg.rf.a551a5c87d2d1b15349d59b2cd445e01.jpg,train,29,1,0,22488,yes,"gap under a lifted, split skin edge; could be delamination rather than a crack"
+0097_train.jpg,IMG_20230512_124231_jpg.rf.e4ff73e900fd64bfe27cd7c028767009.jpg,train,9,1,0,59525,yes,dark opening next to a seam plus a crack running from it; edges approximate
+0098_valid.jpg,IMG_20230513_100322_jpg.rf.f7ed7cffce91fe4ebddde7c7033092d2.jpg,valid,24,1,0,11952,no,
+0099_test.jpg,IMG_20230513_095847_jpg.rf.09a13979bc29963ee1bc8c0617d8e23b.jpg,test,20,1,0,84757,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0100_train.jpg,IMG_20230513_103920_jpg.rf.2ddc8889331807b2dbf67016f8915bb9.jpg,train,31,1,0,13487,no,
+0101_train.jpg,IMG_20230512_125758_jpg.rf.ac53d733452ad9b63431661c5a361a67.jpg,train,14,1,1,33273,yes,"dark gap under a torn, lifted skin edge; part of the dark band may be shadow"
+0102_train.jpg,IMG_20230513_102443_jpg.rf.4e4782c514dbd2eb9800091c94e13c79.jpg,train,29,1,0,21063,yes,"gap under a lifted, torn skin edge; marked as a band of fixed width"
+0103_train.jpg,IMG_20230513_095213_jpg.rf.dd1f05abe9dcdb0f955bfe0a17a9d694.jpg,train,17,1,0,147202,yes,"corrosion hole; dark opening marked, rust rim left out"
+0104_train.jpg,IMG_20230513_102456_jpg.rf.16b25e1821b6a3f7f3d3fd47e2508cd0.jpg,train,29,1,0,4467,yes,split skin edge seen edge-on; only the split line between the two layers is marked
+0105_train.jpg,IMG_20230513_100519_jpg.rf.bda982c5515455b2284d9f85e52b35e3.jpg,train,25,1,0,86042,yes,"corrosion hole; dark opening marked, rust rim left out"
+0106_train.jpg,IMG_20230512_125506_jpg.rf.40d73bb6b732755169893cffb57a1176.jpg,train,12,1,0,92371,yes,torn opening with debris; outline is the dark opening
+0107_train.jpg,IMG_20230512_124246_jpg.rf.b5e91fd723438b6fa0dc9337c7ae8f22.jpg,train,9,1,0,40747,yes,dark opening next to a seam plus a crack running from it; edges approximate
+0109_train.jpg,IMG_20230513_100213_jpg.rf.a72700bd7b9528a053b495803f24b6aa.jpg,train,23,1,0,60326,no,
+0111_valid.jpg,IMG_20230513_103912_jpg.rf.759cf2f34e3ef8b03e38eae6d6e47c85.jpg,valid,31,1,0,8772,no,
+0112_train.jpg,IMG_20230512_125118_jpg.rf.41b507e95492cf5caf010781f21fdd98.jpg,train,11,1,0,8251,yes,only the dark opening of the tear is marked; the crumpled edge above it is left out
+0113_test.jpg,IMG_20230513_101011_jpg.rf.366b49f1e6458fa2d977927eb579375d.jpg,test,26,1,0,26327,yes,corroded split with dark slit and stained opening; boundary approximate
+0114_train.jpg,IMG_20230512_125728_jpg.rf.8c18987ac5fca085b4948fd20477798a.jpg,train,13,1,0,32373,yes,"gap between torn, overlapping skin edges; part of the dark band may be shadow"
+0115_train.jpg,IMG_20230513_101010_jpg.rf.8725f3ff107e1fa6fbc1fa1cc75d1636.jpg,train,26,1,0,16048,yes,corroded split with dark slit and stained opening; boundary approximate
+0116_train.jpg,IMG_20230513_101008_jpg.rf.7464e2fc39113679b217ddd2fa713788.jpg,train,26,1,0,19543,yes,corroded split with dark slit and stained opening; boundary approximate
+0117_train.jpg,IMG_20230513_100132_jpg.rf.225a303d27543f994e41f2bef4d034f4.jpg,train,22,1,0,30846,no,
+0118_train.jpg,IMG_20230513_095218_jpg.rf.9f2ba37707bcf30928f5e3bece9b89dd.jpg,train,17,1,0,108588,yes,"corrosion hole; dark opening marked, rust rim left out"
+0119_train.jpg,IMG_20230512_131356_jpg.rf.2b086b6cb94c5a193d794f569642a394.jpg,train,15,2,0,12595,no,
+0120_train.jpg,IMG_20230513_102428_jpg.rf.8264f819f6b33818555d161a4b8fd355.jpg,train,29,1,0,28808,yes,"gap under a lifted, split skin edge; could be delamination rather than a crack"
+0121_train.jpg,IMG_20230513_102448_jpg.rf.76e3d710ba78a5dcf8d43b8170aaf746.jpg,train,29,1,0,3439,yes,split skin edge seen edge-on; only the split line between the two layers is marked
+0122_train.jpg,IMG_20230513_101039_jpg.rf.0d2b14277dd68dc86ae0a7bfae6d5455.jpg,train,27,1,0,18418,yes,corroded split with dark slit and stained opening; boundary approximate
+0123_train.jpg,IMG_20230513_101547_jpg.rf.4784db106d139da8843d3ef95a0d9870.jpg,train,28,1,1,7616,yes,"blurred; small dark opening under a torn edge, boundary approximate"
+0124_valid.jpg,IMG_20230513_100001_jpg.rf.6dc1cc72d76fd400514db1b47ed9ebc5.jpg,valid,21,1,0,17881,yes,corrosion pits joined by a crack; pits and crack both marked
+0125_train.jpg,IMG_20230513_095726_jpg.rf.06c9fccd9a34be9b3e5c6ef82d7eae43.jpg,train,19,1,0,72734,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0126_train.jpg,IMG_20230511_103815_jpg.rf.cc42ae2004de94293c37154994ed3d24.jpg,train,4,1,0,13606,yes,"paint-layer tear; the dark slit edges are marked, the pale peeled strip between them is not"
+0127_train.jpg,IMG_20230513_095954_jpg.rf.94d9ce5ff4044dd2a4f1ec802fae25d1.jpg,train,21,1,0,15322,yes,corrosion pits joined by a crack; pits and crack both marked
+0128_train.jpg,IMG_20230513_101011_jpg.rf.7c9bd63f47c6c46fec86844f1d9b6f30.jpg,train,26,1,0,24231,yes,corroded split with dark slit and stained opening; boundary approximate
+0130_train.jpg,IMG_20230512_125726_jpg.rf.3a7a7d1cd0174ae98a238195fb4a8857.jpg,train,13,1,0,28221,yes,"gap between torn, overlapping skin edges; part of the dark band may be shadow"
+0131_train.jpg,IMG_20230513_100206_jpg.rf.f24024d58aa925da33fec2a6152c1500.jpg,train,23,1,0,17778,no,
+0132_train.jpg,IMG_20230513_103906_jpg.rf.1a47593ce1b5159fe00d47daf45f37bf.jpg,train,31,1,0,7879,no,
+0133_train.jpg,IMG_20230511_103819_jpg.rf.ead53babd79e4ba486e28dedbd1384bc.jpg,train,4,1,0,16616,yes,"paint-layer tear; the dark slit edges are marked, the pale peeled strip between them is not"
+0134_train.jpg,IMG_20230513_095801_jpg.rf.fe760d2724717eecd9651099db227887.jpg,train,20,1,0,67965,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0135_valid.jpg,IMG_20230513_100134_jpg.rf.7583b1e08a2b4eac7c65b8ada2f9b5a8.jpg,valid,22,1,0,28786,no,
+0136_train.jpg,IMG_20230513_095544_jpg.rf.8573562913e23d3879b17b8004bce16d.jpg,train,18,1,0,11769,yes,dark gap between torn skin layers; part of the dark band may be shadow
+0137_train.jpg,IMG_20230513_102430_jpg.rf.9cc78029aaa03e8aa31a964e5e51a121.jpg,train,29,1,0,9450,yes,"gap under a lifted, split skin edge; could be delamination rather than a crack"
+0138_train.jpg,IMG_20230513_102806_jpg.rf.47acb9ca74834d93524bb61c03d346c6.jpg,train,30,1,0,16667,yes,"blurred; dark opening with stained torn flap, only the dark part is marked"
+0139_train.jpg,IMG_20230512_121126_jpg.rf.67b3d4220d4f56b3713c8427ebf46757.jpg,train,8,1,0,75346,yes,"large corroded tear; only the dark open part is marked, the rusted band below it is not"
+0140_valid.jpg,IMG_20230513_095724_jpg.rf.e62c34090207acf94704f20e3cbd392b.jpg,valid,19,1,0,68148,yes,torn open trailing edge seen edge-on; outline is the dark opening
+0142_train.jpg,IMG_20230513_102823_jpg.rf.356167efc46bf5417cd4ae48bc3c8629.jpg,train,30,1,0,23556,yes,opening in a torn panel; outline is the dark opening; faint hairlines below it left out
+0143_train.jpg,IMG_20230513_102438_jpg.rf.4fd83f3a579d7e37ad7fb59b461ecbd9.jpg,train,29,1,0,16647,yes,"gap under a lifted, split skin edge; could be delamination rather than a crack"
+0144_train.jpg,IMG_20230512_121118_jpg.rf.1c1a6a102f0b54c75f8ee3e8178ed085.jpg,train,8,1,0,33856,yes,"large corroded tear; only the dark open part is marked, the rusted band below it is not"
+0145_train.jpg,IMG_20230513_102433_jpg.rf.7e5caee4733587cfe8d74e95f3920441.jpg,train,29,1,0,6847,yes,"gap under a lifted, split skin edge; could be delamination rather than a crack"
+0146_train.jpg,IMG_20230513_100337_jpg.rf.8392027be79ff371e7e0707233367398.jpg,train,24,1,0,9187,no,
+0147_train.jpg,IMG_20230513_100155_jpg.rf.5402853e1b58508e25e5f8b035556e6d.jpg,train,23,1,0,5773,no,
+0148_train.jpg,IMG_20230513_100515_jpg.rf.fcfa405f323a8d6dceaa0ab4558d1ed0.jpg,train,25,1,0,50019,yes,"corrosion hole; dark opening marked, rust rim left out"
+0149_valid.jpg,IMG_20230513_103950_jpg.rf.b520cb6ee634b35149c4fe3ffef25574.jpg,valid,31,1,0,10140,no,

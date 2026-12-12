@@ -1,0 +1,129 @@
+{
+ "image": "0064_train.jpg",
+ "original_file": "IMG_20230511_105526_jpg.rf.066f8cf18917ca19a0d0f6afcb5aa2ec.jpg",
+ "split": "train",
+ "burst": 7,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     398,
+     1345
+    ],
+    [
+     534,
+     1365
+    ],
+    [
+     602,
+     1375
+    ]
+   ],
+   "width_px": 8,
+   "box": 71
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     602,
+     1365
+    ],
+    [
+     641,
+     1361
+    ],
+    [
+     654,
+     1433
+    ],
+    [
+     621,
+     1443
+    ],
+    [
+     606,
+     1404
+    ]
+   ],
+   "box": 71
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     612,
+     1404
+    ],
+    [
+     728,
+     1410
+    ],
+    [
+     922,
+     1418
+    ],
+    [
+     1117,
+     1429
+    ],
+    [
+     1233,
+     1437
+    ],
+    [
+     1311,
+     1439
+    ],
+    [
+     1408,
+     1443
+    ]
+   ],
+   "width_px": 10,
+   "box": 71
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1194,
+     1257
+    ],
+    [
+     1311,
+     1247
+    ],
+    [
+     1505,
+     1247
+    ],
+    [
+     1699,
+     1251
+    ],
+    [
+     1835,
+     1247
+    ],
+    [
+     1932,
+     1237
+    ],
+    [
+     1981,
+     1214
+    ]
+   ],
+   "width_px": 10,
+   "box": 71
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "71": "paint-layer tear; the two dark slit edges are marked, the pale peeled strip between them is not"
+ }
+}

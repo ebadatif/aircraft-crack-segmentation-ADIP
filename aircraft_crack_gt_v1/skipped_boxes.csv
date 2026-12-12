@@ -1,0 +1,16 @@
+file,original_file,split,box,x1,y1,x2,y2,reason
+0016_train.jpg,IMG_20230512_124900_jpg.rf.61436705ba9db62194f94edaf15d7168.jpg,train,0,1050,750,2230,2350,out of focus
+0026_train.jpg,IMG_20230511_102314_jpg.rf.114155753b4213db8942a452d293ce24.jpg,train,0,370,440,1530,1820,"paint flap, no visible crack"
+0028_train.jpg,IMG_20230511_102326_jpg.rf.766784e1f1e332b4684e3d635c9051f5.jpg,train,0,210,1250,1900,2180,"peeled paint flap, no crack"
+0029_train.jpg,IMG_20230511_104647_jpg.rf.18635a2b81d6877547910396dbe6b1b5.jpg,train,1,1520,2175,1970,2560,"panel edge / shadow, ambiguous"
+0042_train.jpg,IMG_20230512_125001_jpg.rf.52e04bbdab77d71af47feddc3792e303.jpg,train,0,260,350,1030,1970,no clearly visible crack inside the box
+0055_train.jpg,IMG_20230511_102959_jpg.rf.6424d00798f6195852d3ed1ee9ab056c.jpg,train,0,1100,170,2430,930,"lifted paint flap, no crack"
+0071_train.jpg,IMG_20230513_101013_jpg.rf.00be6fead9e70eb60c929d63c02a40c4.jpg,train,0,1080,1300,1930,2250,"blurred, crack edges not clear"
+0077_train.jpg,IMG_20230511_102305_jpg.rf.6eed8ef82843713688bea10c1cce335e.jpg,train,0,350,1230,1380,2000,"curved dark band looks like a panel joint, not a crack"
+0091_train.jpg,IMG_20230511_102300_jpg.rf.06c9bb4beb82c3e8601c70ca79e0b8c5.jpg,train,0,1155,1115,2085,1845,"lifted paint flap, no crack"
+0101_train.jpg,IMG_20230512_125758_jpg.rf.ac53d733452ad9b63431661c5a361a67.jpg,train,1,0,710,390,1110,"lap-joint edge and its shadow, no crack"
+0108_train.jpg,IMG_20230512_124255_jpg.rf.6c0744aa8bdc31dd3da315c5dfa33513.jpg,train,0,1380,1420,2010,2350,cavity with no clear crack edge; only the deep interior is visible
+0110_train.jpg,IMG_20230511_103022_jpg.rf.b3621ddc089cbe13faebef7f38fc14b7.jpg,train,0,850,1040,2110,1500,"lifted paint flap, no crack"
+0123_train.jpg,IMG_20230513_101547_jpg.rf.4784db106d139da8843d3ef95a0d9870.jpg,train,1,1680,690,2500,1335,"bent skin tip against the sky, no visible crack"
+0129_train.jpg,IMG_20230511_103004_jpg.rf.ea98b2ad8950ff0d79d5e7f529e906b3.jpg,train,0,960,1020,2150,1450,"lifted paint flap seen edge-on, no crack"
+0141_train.jpg,IMG_20230511_103018_jpg.rf.12326448eaa529637199cf4ff96f2757.jpg,train,0,1130,1080,2170,1540,"lifted paint flap, no crack"

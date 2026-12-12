@@ -1,0 +1,62 @@
+{
+ "image": "0123_train.jpg",
+ "original_file": "IMG_20230513_101547_jpg.rf.4784db106d139da8843d3ef95a0d9870.jpg",
+ "split": "train",
+ "burst": 28,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1365,
+     1238
+    ],
+    [
+     1409,
+     1218
+    ],
+    [
+     1459,
+     1205
+    ],
+    [
+     1491,
+     1192
+    ],
+    [
+     1522,
+     1212
+    ],
+    [
+     1547,
+     1238
+    ],
+    [
+     1597,
+     1262
+    ],
+    [
+     1522,
+     1256
+    ],
+    [
+     1459,
+     1254
+    ],
+    [
+     1397,
+     1246
+    ]
+   ],
+   "box": 134
+  }
+ ],
+ "skipped_boxes": {
+  "135": "bent skin tip against the sky, no visible crack"
+ },
+ "low_confidence": {
+  "134": "blurred; small dark opening under a torn edge, boundary approximate"
+ }
+}

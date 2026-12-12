@@ -1,0 +1,149 @@
+{
+ "image": "0133_train.jpg",
+ "original_file": "IMG_20230511_103819_jpg.rf.ead53babd79e4ba486e28dedbd1384bc.jpg",
+ "split": "train",
+ "burst": 4,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1136,
+     926
+    ],
+    [
+     1251,
+     964
+    ],
+    [
+     1354,
+     996
+    ],
+    [
+     1405,
+     1009
+    ],
+    [
+     1508,
+     1041
+    ],
+    [
+     1559,
+     1055
+    ],
+    [
+     1610,
+     1074
+    ],
+    [
+     1649,
+     1081
+    ]
+   ],
+   "width_px": 9,
+   "box": 145
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1649,
+     1081
+    ],
+    [
+     1690,
+     1074
+    ],
+    [
+     1792,
+     1062
+    ],
+    [
+     1895,
+     1049
+    ]
+   ],
+   "width_px": 7,
+   "box": 145
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1649,
+     1132
+    ],
+    [
+     1726,
+     1145
+    ],
+    [
+     1828,
+     1164
+    ],
+    [
+     1905,
+     1183
+    ],
+    [
+     1969,
+     1209
+    ],
+    [
+     2008,
+     1222
+    ]
+   ],
+   "width_px": 9,
+   "box": 145
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1899,
+     1049
+    ],
+    [
+     1944,
+     1062
+    ],
+    [
+     2033,
+     1087
+    ],
+    [
+     2136,
+     1106
+    ],
+    [
+     2226,
+     1126
+    ]
+   ],
+   "width_px": 9,
+   "box": 145
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1649,
+     1081
+    ],
+    [
+     1649,
+     1132
+    ]
+   ],
+   "width_px": 12,
+   "box": 145
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "145": "paint-layer tear; the dark slit edges are marked, the pale peeled strip between them is not"
+ }
+}

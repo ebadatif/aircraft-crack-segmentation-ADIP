@@ -1,0 +1,87 @@
+{
+ "image": "0138_train.jpg",
+ "original_file": "IMG_20230513_102806_jpg.rf.47acb9ca74834d93524bb61c03d346c6.jpg",
+ "split": "train",
+ "burst": 30,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     2102,
+     960
+    ],
+    [
+     2140,
+     950
+    ],
+    [
+     2175,
+     955
+    ],
+    [
+     2185,
+     1000
+    ],
+    [
+     2170,
+     1060
+    ],
+    [
+     2160,
+     1110
+    ],
+    [
+     2150,
+     1160
+    ],
+    [
+     2130,
+     1195
+    ],
+    [
+     2110,
+     1175
+    ],
+    [
+     2100,
+     1120
+    ],
+    [
+     2095,
+     1060
+    ],
+    [
+     2098,
+     1000
+    ]
+   ],
+   "box": 150
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     2125,
+     1200
+    ],
+    [
+     2140,
+     1250
+    ],
+    [
+     2155,
+     1300
+    ]
+   ],
+   "width_px": 8,
+   "box": 150
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "150": "blurred; dark opening with stained torn flap, only the dark part is marked"
+ }
+}

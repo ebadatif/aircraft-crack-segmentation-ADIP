@@ -1,0 +1,61 @@
+{
+ "image": "0102_train.jpg",
+ "original_file": "IMG_20230513_102443_jpg.rf.4e4782c514dbd2eb9800091c94e13c79.jpg",
+ "split": "train",
+ "burst": 29,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1798,
+     1244
+    ],
+    [
+     1823,
+     1323
+    ],
+    [
+     1872,
+     1391
+    ],
+    [
+     1911,
+     1450
+    ],
+    [
+     1950,
+     1509
+    ],
+    [
+     1999,
+     1577
+    ],
+    [
+     2038,
+     1646
+    ],
+    [
+     2077,
+     1705
+    ],
+    [
+     2117,
+     1764
+    ],
+    [
+     2156,
+     1793
+    ]
+   ],
+   "width_px": 30,
+   "box": 112
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "112": "gap under a lifted, torn skin edge; marked as a band of fixed width"
+ }
+}

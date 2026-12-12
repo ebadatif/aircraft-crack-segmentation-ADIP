@@ -1,0 +1,64 @@
+{
+ "image": "0112_train.jpg",
+ "original_file": "IMG_20230512_125118_jpg.rf.41b507e95492cf5caf010781f21fdd98.jpg",
+ "split": "train",
+ "burst": 11,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1650,
+     1560
+    ],
+    [
+     1670,
+     1600
+    ],
+    [
+     1700,
+     1650
+    ],
+    [
+     1730,
+     1700
+    ],
+    [
+     1745,
+     1760
+    ],
+    [
+     1720,
+     1810
+    ],
+    [
+     1700,
+     1790
+    ],
+    [
+     1700,
+     1740
+    ],
+    [
+     1680,
+     1690
+    ],
+    [
+     1660,
+     1640
+    ],
+    [
+     1645,
+     1590
+    ]
+   ],
+   "box": 122
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "122": "only the dark opening of the tear is marked; the crumpled edge above it is left out"
+ }
+}

@@ -22,6 +22,16 @@ roi_preview/
 stage3_preview/
 *.zip
 
+# Local dataset images and generated training/review outputs
+aircraft_crack_gt_v1/images/
+aircraft_crack_gt_v1/labelme/
+aircraft_crack_gt_v1/masks/
+aircraft_crack_gt_v1/preview/
+/diagnose_overlays/
+/runs/
+/yolo_resplit/
+/zero_review/
+
 # Course admin / private notes: not for the public repo
 ADIPProjectGuidelinesSheet.pdf
 ADIPProjectRubrics.pdf

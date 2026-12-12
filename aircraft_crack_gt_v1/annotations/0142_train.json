@@ -1,0 +1,84 @@
+{
+ "image": "0142_train.jpg",
+ "original_file": "IMG_20230513_102823_jpg.rf.356167efc46bf5417cd4ae48bc3c8629.jpg",
+ "split": "train",
+ "burst": 30,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1845,
+     1455
+    ],
+    [
+     1880,
+     1460
+    ],
+    [
+     1920,
+     1480
+    ],
+    [
+     1940,
+     1500
+    ],
+    [
+     1925,
+     1530
+    ],
+    [
+     1920,
+     1580
+    ],
+    [
+     1915,
+     1620
+    ],
+    [
+     1890,
+     1660
+    ],
+    [
+     1860,
+     1700
+    ],
+    [
+     1830,
+     1740
+    ],
+    [
+     1805,
+     1765
+    ],
+    [
+     1805,
+     1720
+    ],
+    [
+     1810,
+     1660
+    ],
+    [
+     1820,
+     1600
+    ],
+    [
+     1825,
+     1540
+    ],
+    [
+     1835,
+     1490
+    ]
+   ],
+   "box": 154
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "154": "opening in a torn panel; outline is the dark opening; faint hairlines below it left out"
+ }
+}

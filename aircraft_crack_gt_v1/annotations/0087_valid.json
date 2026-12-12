@@ -1,0 +1,83 @@
+{
+ "image": "0087_valid.jpg",
+ "original_file": "IMG_20230513_102826_jpg.rf.695c5d5c188daabe8f4d0355d8a56ba9.jpg",
+ "split": "valid",
+ "burst": 30,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1674,
+     1284
+    ],
+    [
+     1798,
+     1289
+    ],
+    [
+     1807,
+     1365
+    ],
+    [
+     1779,
+     1450
+    ],
+    [
+     1760,
+     1546
+    ],
+    [
+     1722,
+     1622
+    ],
+    [
+     1689,
+     1670
+    ],
+    [
+     1674,
+     1622
+    ],
+    [
+     1660,
+     1479
+    ],
+    [
+     1674,
+     1365
+    ]
+   ],
+   "box": 96
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1689,
+     1670
+    ],
+    [
+     1693,
+     1708
+    ],
+    [
+     1698,
+     1800
+    ],
+    [
+     1703,
+     1889
+    ]
+   ],
+   "width_px": 8,
+   "box": 96
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "96": "opening under a peeled flap; only the dark opening and the crack below it are marked"
+ }
+}

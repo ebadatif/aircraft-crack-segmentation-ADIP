@@ -1,0 +1,118 @@
+{
+ "image": "0126_train.jpg",
+ "original_file": "IMG_20230511_103815_jpg.rf.cc42ae2004de94293c37154994ed3d24.jpg",
+ "split": "train",
+ "burst": 4,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1560,
+     1218
+    ],
+    [
+     1591,
+     1218
+    ],
+    [
+     1691,
+     1209
+    ],
+    [
+     1816,
+     1211
+    ],
+    [
+     1941,
+     1209
+    ],
+    [
+     2047,
+     1205
+    ]
+   ],
+   "width_px": 9,
+   "box": 138
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1004,
+     1299
+    ],
+    [
+     1129,
+     1301
+    ],
+    [
+     1204,
+     1305
+    ],
+    [
+     1291,
+     1299
+    ],
+    [
+     1379,
+     1289
+    ],
+    [
+     1441,
+     1268
+    ],
+    [
+     1504,
+     1243
+    ],
+    [
+     1560,
+     1218
+    ]
+   ],
+   "width_px": 9,
+   "box": 138
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1491,
+     1336
+    ],
+    [
+     1560,
+     1343
+    ],
+    [
+     1629,
+     1351
+    ]
+   ],
+   "width_px": 8,
+   "box": 138
+  },
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1216,
+     1311
+    ],
+    [
+     1241,
+     1355
+    ]
+   ],
+   "width_px": 10,
+   "box": 138
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "138": "paint-layer tear; the dark slit edges are marked, the pale peeled strip between them is not"
+ }
+}

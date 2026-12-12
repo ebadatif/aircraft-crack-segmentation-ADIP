@@ -1,0 +1,84 @@
+{
+ "image": "0130_train.jpg",
+ "original_file": "IMG_20230512_125726_jpg.rf.3a7a7d1cd0174ae98a238195fb4a8857.jpg",
+ "split": "train",
+ "burst": 13,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1337,
+     1443
+    ],
+    [
+     1497,
+     1393
+    ],
+    [
+     1647,
+     1348
+    ],
+    [
+     1747,
+     1333
+    ],
+    [
+     1897,
+     1303
+    ],
+    [
+     1997,
+     1278
+    ],
+    [
+     2047,
+     1253
+    ],
+    [
+     2077,
+     1278
+    ],
+    [
+     1997,
+     1308
+    ],
+    [
+     1897,
+     1343
+    ],
+    [
+     1797,
+     1383
+    ],
+    [
+     1737,
+     1403
+    ],
+    [
+     1667,
+     1398
+    ],
+    [
+     1597,
+     1398
+    ],
+    [
+     1497,
+     1413
+    ],
+    [
+     1337,
+     1458
+    ]
+   ],
+   "box": 142
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "142": "gap between torn, overlapping skin edges; part of the dark band may be shadow"
+ }
+}

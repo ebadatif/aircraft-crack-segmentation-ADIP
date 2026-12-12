@@ -1,0 +1,76 @@
+{
+ "image": "0145_train.jpg",
+ "original_file": "IMG_20230513_102433_jpg.rf.7e5caee4733587cfe8d74e95f3920441.jpg",
+ "split": "train",
+ "burst": 29,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1225,
+     1610
+    ],
+    [
+     1290,
+     1590
+    ],
+    [
+     1360,
+     1565
+    ],
+    [
+     1430,
+     1540
+    ],
+    [
+     1500,
+     1505
+    ],
+    [
+     1560,
+     1480
+    ],
+    [
+     1610,
+     1462
+    ],
+    [
+     1630,
+     1478
+    ],
+    [
+     1570,
+     1495
+    ],
+    [
+     1510,
+     1520
+    ],
+    [
+     1450,
+     1545
+    ],
+    [
+     1380,
+     1572
+    ],
+    [
+     1310,
+     1597
+    ],
+    [
+     1240,
+     1625
+    ]
+   ],
+   "box": 157
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "157": "gap under a lifted, split skin edge; could be delamination rather than a crack"
+ }
+}

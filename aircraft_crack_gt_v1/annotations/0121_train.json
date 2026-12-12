@@ -1,0 +1,37 @@
+{
+ "image": "0121_train.jpg",
+ "original_file": "IMG_20230513_102448_jpg.rf.76e3d710ba78a5dcf8d43b8170aaf746.jpg",
+ "split": "train",
+ "burst": 29,
+ "width": 3000,
+ "height": 3000,
+ "shapes": [
+  {
+   "type": "polyline",
+   "points": [
+    [
+     1150,
+     990
+    ],
+    [
+     1294,
+     1013
+    ],
+    [
+     1406,
+     1035
+    ],
+    [
+     1450,
+     1040
+    ]
+   ],
+   "width_px": 10,
+   "box": 132
+  }
+ ],
+ "skipped_boxes": {},
+ "low_confidence": {
+  "132": "split skin edge seen edge-on; only the split line between the two layers is marked"
+ }
+}
