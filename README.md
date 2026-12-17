@@ -23,6 +23,8 @@ scratches and paint edges look like cracks. The project has two parts:
   Wilcoxon p = 5e-5 over 30 photo bursts) while recall barely moves (0.365 -> 0.357).
 - Restricting the pipeline to perfect (oracle) crack boxes doubles its precision
   (0.222 -> 0.494) at the same recall.
+- As a stand-alone crack box detector on Innovation Hangar v2 (no training) it reaches crack
+  AP50 0.014 on test, about 50 times below the fine-tuned detectors (`classical/ihv2_detector/`).
 
 **Detection** (bounding boxes, `detection/`, same validation and test images as the published
 baseline on this dataset)
@@ -76,7 +78,9 @@ classical/                  Part 1: classical pixel segmentation (no learned mod
     aircraft_*.py, oracle_box_cascade.py, ...   diagnostics, box-level evaluation, YOLO cascade
     aircraft_crack_gt_v1/   the 138 hand-traced crack annotations (shapes, index, build tools)
     *_per_image.csv         per-image results used by the statistics scripts
+  ihv2_detector/            the classical pipeline as a crack box detector on Innovation Hangar v2
 detection/                  Part 2: deep-learning detection on Innovation Hangar v2
+  configs/                  ultralytics args.yaml of every YOLO training run in the paper
   evaluate.py               the shared evaluator every model is scored with
   preds/                    saved predictions of every model (val and test)
   ablations/                the levers that did not help
@@ -99,9 +103,8 @@ Images and model weights are not committed. The hand-traced masks are rebuilt fr
 ## Not in this repository
 
 - The SAM 3 fine-tuning pilot and the Qwen3-VL-8B verifier were run in separate notebooks.
-- The classical pipeline run as a stand-alone box detector on Innovation Hangar v2
-  (crack AP50 0.014): script to be added.
-- Trained weights (too large for git).
+- Trained weights (too large for git), and the saved predictions of the classical detector and
+  the zero-shot detectors (rerun with `classical/ihv2_detector/` and `detection/ablations/zeroshot.py`).
 
 ## Authors
 

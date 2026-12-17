@@ -94,6 +94,13 @@ ProbEn here uses the two-class product rule on Platt-calibrated scores,
 
 ## Notes
 
+- **Run records.** `configs/` holds the ultralytics `args.yaml` written by each YOLO training
+  run of the paper: Arm 0 (`arm0_yolo26s`), YOLO26m (`arm_yolo26m`) and the five tuning runs
+  (`tune_cfg0`-`tune_cfg4`; `tune_cfg0-2` is a repeat of `tune_cfg0`). Paths inside them are the
+  original Colab paths; `train.py` and `ablations/tuning.py` are the runnable equivalents.
+  RF-DETR writes no such file; its settings are in `train.py`.
+- **Classical baseline.** The training-free classical detector on the same images is in
+  [`../classical/ihv2_detector/`](../classical/ihv2_detector/).
 - **Labels.** YOLO26s, the tuning runs and the cue-stack arm were trained on the original
   labels; YOLO26m and RF-DETR on the repaired labels (`prepare_data.py`). All evaluation uses
   the repaired validation and test labels.
