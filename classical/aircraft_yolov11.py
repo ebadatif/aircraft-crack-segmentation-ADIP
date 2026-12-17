@@ -4,8 +4,8 @@ Trains from COCO-pretrained weights on train/, validates on val/, and reports de
 mAP on the held-out test/ split (the images with masks + their burst siblings). Images with
 no label file are background negatives and are used automatically.
 
-Run first:  python3 resplit_by_burst.py   (makes yolo_resplit/data.yaml)
-Then:       python3 train_yolo11.py
+Run first:  python3 resplit.py   (makes yolo_resplit/data.yaml)
+Then:       python3 aircraft_yolov11.py
 Needs:      pip install ultralytics
 """
 import csv, collections

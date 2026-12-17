@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-train_yolo11_oversampled.py
+aircraft_yolov11_oversampled.py
 
 Trains YOLO11s on the crack-oversampled aircraft data, then evaluates the best
 checkpoint on the held-out TEST split.
@@ -13,7 +13,7 @@ Everything else (imgsz 640, batch 4) is held equal so the baseline-vs-oversample
 comparison isolates the effect of oversampling and nothing else.
 
 Run:
-  python3 train_yolo11_oversampled.py
+  python3 aircraft_yolov11_oversampled.py
 """
 import os, glob, yaml
 from collections import Counter

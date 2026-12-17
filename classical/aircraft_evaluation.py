@@ -367,6 +367,7 @@ METHODS = {
 # which methods to actually run and print
 METHODS_TO_RUN = ["frangi", "canny", "union", "blackhat",
                   "union+s3", "blackhat+s3", "union+s3x", "blackhat+s3x"]
+DEFAULT_METHODS = METHODS_TO_RUN   # used by aircraft_box_eval.py / aircraft_boxes.py
 
 
 # ===================== data =====================

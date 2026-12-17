@@ -1,8 +1,8 @@
 """Box-vs-box evaluation: draw a box around each predicted crack and compare with the dataset's crack boxes.
 
-    python -W ignore box_iou_eval.py --split valid                       # default methods
-    python -W ignore box_iou_eval.py --split valid --merge 25 --save 10
-    python -W ignore box_iou_eval.py --split valid --methods union union+roi
+    python -W ignore aircraft_boxes.py --split valid                       # default methods
+    python -W ignore aircraft_boxes.py --split valid --merge 25 --save 10
+    python -W ignore aircraft_boxes.py --split valid --methods union union+s3
 
 How predicted boxes are made: the binary prediction is dilated by --merge px so fragments of one crack join up, each
 connected group becomes ONE box (tight around the real predicted pixels, not the dilated blob); groups with fewer than
@@ -14,12 +14,12 @@ Reported per method (see also the CONTAINMENT table at the end, the better headl
       mean_IoU / mean_Dice of the matched pairs  (box Dice = 2*IoU / (1+IoU))
   Box-mask overlap, on crack images: all predicted boxes filled vs all crack boxes filled -> Dice, IoU (mean over images)
   False alarms: predicted boxes per image on images with NO crack label, and how many unmatched boxes sit on other defect classes
-Run box_eval.py first on the same split: both scripts share the .pred_cache/, so this one is then nearly instant.
+Run aircraft_box_eval.py first on the same split: both scripts share the .pred_cache/, so this one is then nearly instant.
 """
 import argparse, csv, glob, hashlib, importlib, os, sys
 from collections import Counter
 import cv2, numpy as np
-import box_eval as B
+import aircraft_box_eval as B
 
 THRS = (0.1, 0.3, 0.5)
 IOP_THRS = (0.5, 0.8)
@@ -86,7 +86,7 @@ def fill(boxes, shape):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default=B.DATASET); ap.add_argument("--split", default="valid")
-    ap.add_argument("--module", default="methods_all"); ap.add_argument("--methods", nargs="*", default=None)
+    ap.add_argument("--module", default="aircraft_evaluation"); ap.add_argument("--methods", nargs="*", default=None)
     ap.add_argument("--n", type=int, default=0); ap.add_argument("--long-side", type=int, default=1024)
     ap.add_argument("--merge", type=int, default=20, help="px: dilate prediction before grouping fragments into one box")
     ap.add_argument("--min-px", type=int, default=50, help="ignore predicted groups smaller than this many pixels")

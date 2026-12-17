@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-make_oversample.py - oversample the crack class for YOLO training WITHOUT
+aircraft_oversample.py - oversample the crack class for YOLO training WITHOUT
 copying any image files.
 
 How it works
@@ -13,7 +13,7 @@ zero extra disk used, val/test are left completely untouched, fully reproducible
 
 Usage
 -----
-  python3 make_oversample.py <dataset_dir> [factor]
+  python3 aircraft_oversample.py <dataset_dir> [factor]
     dataset_dir : folder with data.yaml + train/ val/ test/   (e.g. yolo_resplit)
     factor      : how many times TOTAL each crack image appears (default 4)
 
@@ -51,7 +51,7 @@ def has_crack(label_path, crack_id):
 
 def main():
     if len(sys.argv) < 2:
-        print("usage: python3 make_oversample.py <dataset_dir> [factor]")
+        print("usage: python3 aircraft_oversample.py <dataset_dir> [factor]")
         sys.exit(1)
     root = os.path.abspath(sys.argv[1])
     factor = int(sys.argv[2]) if len(sys.argv) > 2 else 4

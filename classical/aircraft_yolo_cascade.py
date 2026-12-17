@@ -18,7 +18,7 @@ Detector: the CLEAN 2d baseline best.pt (NOT the oversampled one - 2f showed it'
 worse on test crack). Everything on the 1024px frame, same as aircraft_evaluation.py
 and the oracle script, so all three rows are directly comparable.
 
-Run:  python3 yolo_box_cascade.py
+Run:  python3 aircraft_yolo_cascade.py
 """
 import glob, os, csv
 import numpy as np, cv2

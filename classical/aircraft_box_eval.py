@@ -1,14 +1,14 @@
 """Box-level evaluation on the pulled aircraft dataset - fast version (parallel + prediction cache). No hand-traced masks.
 
-    python -W ignore box_eval.py --split valid                          # all methods in DEFAULT_METHODS, parallel
-    python -W ignore box_eval.py --split valid --workers 8 --save 10
-    python -W ignore box_eval.py --split valid --methods union union+roi
-    python -W ignore box_eval.py --split valid --only-crack             # skip images with no crack label (fastest)
-    python -W ignore box_eval.py --split valid --max-nocrack 30         # keep only 30 of the no-crack images
+    python -W ignore aircraft_box_eval.py --split valid                          # all methods in DEFAULT_METHODS, parallel
+    python -W ignore aircraft_box_eval.py --split valid --workers 8 --save 10
+    python -W ignore aircraft_box_eval.py --split valid --methods union union+s3
+    python -W ignore aircraft_box_eval.py --split valid --only-crack             # skip images with no crack label (fastest)
+    python -W ignore aircraft_box_eval.py --split valid --max-nocrack 30         # keep only 30 of the no-crack images
 
 Metrics (crack images = images with >= 1 crack box; boxes widened by --margin px):
   box_recall, fp_px, pix_precision, comp_precision, fp_nocrack_cov, + component confusion (crack/dent/scratch/.../background)
-Speed-ups: (1) methods_all.py computes denoise/Frangi/Canny once per image, (2) images run in parallel (--workers),
+Speed-ups: (1) the methods come from aircraft_evaluation.py (--module), (2) images run in parallel (--workers),
 (3) predictions are cached to .pred_cache/ so re-running with a different --margin/--min-px is almost instant.
 The cache key is a hash of the methods file + long-side. If you edit OTHER files that a method uses, run with --no-cache.
 """
@@ -125,7 +125,7 @@ def process(task):
 
 
 def cache_key(mod, long_side):
-    """Hash of the methods module AND any files it lists in CACHE_FILES, so editing stage3.py invalidates the cache."""
+    """Hash of the methods module AND any files it lists in CACHE_FILES, so editing a listed file invalidates the cache."""
     h = hashlib.sha1()
     for f in [mod.__file__] + list(getattr(mod, "CACHE_FILES", [])):
         h.update(open(f, "rb").read())
@@ -139,7 +139,7 @@ def init_worker():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default=DATASET); ap.add_argument("--split", default="valid")
-    ap.add_argument("--module", default="methods_all", help="python module defining METHODS (and optional DEFAULT_METHODS)")
+    ap.add_argument("--module", default="aircraft_evaluation", help="python module defining METHODS (and optional DEFAULT_METHODS)")
     ap.add_argument("--methods", nargs="*", default=None)
     ap.add_argument("--n", type=int, default=0, help="first N images only (0 = all)")
     ap.add_argument("--drop-empty", action="store_true", help="drop images with a missing/empty label file (keeps images labelled only with other defects)")

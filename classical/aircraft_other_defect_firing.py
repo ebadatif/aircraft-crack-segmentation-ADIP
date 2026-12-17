@@ -1,3 +1,9 @@
+"""How often the classical union+s3 pipeline fires inside boxes of the OTHER defect classes
+(dent, missing-head, paint-off, scratch) on aircraft images that contain no crack.
+Reads the burst re-split dataset from resplit.py; at most 40 boxes per class.
+
+Run:  python3 aircraft_other_defect_firing.py
+"""
 import glob, os
 import numpy as np, cv2
 from aircraft_evaluation import METHODS

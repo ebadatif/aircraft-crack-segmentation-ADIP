@@ -11,7 +11,7 @@ Output:
   OUT   = a new dataset folder (train/ val/ test/ + data.yaml) ready for YOLO.
 Images with no label file are kept as-is (they are background negatives — good for YOLO).
 
-Run:  python3 resplit_by_burst.py
+Run:  python3 resplit.py
 """
 import csv, re, shutil, random
 from pathlib import Path
