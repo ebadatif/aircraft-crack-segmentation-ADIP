@@ -1,6 +1,12 @@
+# Everything needed to reproduce the paper's numbers on CPU (classical scripts and
+# detection/fuse_eval.py, analysis.py, figures.py, ablations/wbf.py, ablations/proben.py)
 numpy
+scipy
 opencv-python
 scikit-image
-scipy
+scikit-learn
 matplotlib
+pyyaml
+pillow
+ensemble-boxes
 roboflow

@@ -1,0 +1,7 @@
+# Extra packages for training and inference (detection/train.py, dump_preds.py, the GPU
+# ablations, and the YOLO scripts in classical/). Install requirements.txt first.
+torch
+ultralytics
+rfdetr
+transformers
+phasepack
