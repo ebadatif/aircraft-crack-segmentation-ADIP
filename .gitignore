@@ -29,10 +29,10 @@ stage3_preview/
 *.zip
 
 # Local dataset images and generated training/review outputs
-classical/aircraft_crack_gt_v1/images/
-classical/aircraft_crack_gt_v1/labelme/
-classical/aircraft_crack_gt_v1/masks/
-classical/aircraft_crack_gt_v1/preview/
+classical/aircraft/aircraft_crack_gt_v1/images/
+classical/aircraft/aircraft_crack_gt_v1/labelme/
+classical/aircraft/aircraft_crack_gt_v1/masks/
+classical/aircraft/aircraft_crack_gt_v1/preview/
 diagnose_overlays/
 runs/
 yolo_resplit/

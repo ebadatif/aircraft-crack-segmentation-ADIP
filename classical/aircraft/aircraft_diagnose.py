@@ -24,6 +24,8 @@ Then open diagnose_overlays/ and upload a couple (one worst, one best) here.
 """
 import glob, os
 import numpy as np, cv2
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # shared metrics.py lives in classical/
 import metrics
 from aircraft_evaluation import load_pair, METHODS, IMG_DIR, MASK_DIR, LONG_SIDE
 

@@ -54,8 +54,9 @@ python detection/figures.py        # figures -> detection/figures/
 python detection/ablations/wbf.py
 python detection/ablations/proben.py
 
-cd classical
+cd classical/aircraft
 python aircraft_wilcoxon_test.py   # Stage 3 statistics from aircraft_per_image.csv
+cd ../concrete
 python concrete_wilcoxon_test.py   # black-hat vs union on concrete
 ```
 
@@ -67,14 +68,15 @@ The classical evaluations need the images, which are not committed; see
 ## Repository map
 
 ```
-classical/                  Part 1: classical pixel segmentation (run scripts from inside this folder)
+classical/                  Part 1: classical pixel segmentation (no learned model)
   metrics.py                shared pixel metrics (strict Dice/IoU, 2 px tolerant P/R/F1, clDice)
-  concrete_*.py             DeepCrack control: pipeline, evaluation, Wilcoxon test
-  aircraft_evaluation.py    Frangi, Canny, union, black-hat, Stage 3 (s3, s3x) vs the 138 masks
-  aircraft_*.py, oracle_box_cascade.py, ...   diagnostics, box-level evaluation, YOLO cascade
-  aircraft_crack_gt_v1/     the 138 hand-traced crack annotations (shapes, index, build tools)
-  *_per_image.csv           per-image results used by the statistics scripts
-detection/                  Part 2: detection on Innovation Hangar v2
+  concrete/                 DeepCrack control: pipeline, evaluation, Wilcoxon test
+  aircraft/                 aircraft skin (run scripts from inside this folder)
+    aircraft_evaluation.py  Frangi, Canny, union, black-hat, Stage 3 (s3, s3x) vs the 138 masks
+    aircraft_*.py, oracle_box_cascade.py, ...   diagnostics, box-level evaluation, YOLO cascade
+    aircraft_crack_gt_v1/   the 138 hand-traced crack annotations (shapes, index, build tools)
+    *_per_image.csv         per-image results used by the statistics scripts
+detection/                  Part 2: deep-learning detection on Innovation Hangar v2
   evaluate.py               the shared evaluator every model is scored with
   preds/                    saved predictions of every model (val and test)
   ablations/                the levers that did not help
@@ -88,11 +90,11 @@ docs/                       project proposal
   3217 train / 642 validation / 429 test images; crack, dent, missing-head, paint-off, scratch.
 - **Aircraft skin defects (merged)**, Roboflow Universe, CC BY 4.0, by Dibya Dillip:
   <https://universe.roboflow.com/dibya-dillip/aircraft-skin-defects-merged-final>.
-  Source of the 138 images we traced crack masks for (`classical/aircraft_crack_gt_v1/`).
+  Source of the 138 images we traced crack masks for (`classical/aircraft/aircraft_crack_gt_v1/`).
 - **DeepCrack** (concrete), used as a control for the classical pipeline.
 
 Images and model weights are not committed. The hand-traced masks are rebuilt from the shapes in
-`classical/aircraft_crack_gt_v1/` with `tools/build.py`.
+`classical/aircraft/aircraft_crack_gt_v1/` with `tools/build.py`.
 
 ## Not in this repository
 

@@ -1,8 +1,17 @@
 # Part 1: classical crack segmentation
 
 A training-free pipeline (no learned model) that segments cracks at pixel level, scored
-against hand-traced masks. Run every script from inside this folder (`cd classical`): paths
-such as `aircraft_crack_gt_v1/` and the result CSVs are relative to it.
+against hand-traced masks.
+
+```
+classical/
+  metrics.py     shared by both folders
+  concrete/      DeepCrack control (run from inside: cd classical/concrete)
+  aircraft/      aircraft skin, the 138 masks (run from inside: cd classical/aircraft)
+```
+
+Run each script from inside its own folder: paths such as `aircraft_crack_gt_v1/` and the
+result CSVs are relative to it.
 
 ## The pipeline
 
@@ -37,15 +46,15 @@ light up under it. Statistics are per photo burst (30 bursts), because the 138 i
 ## Scripts
 
 **Shared**
-- `metrics.py`: pixel metrics used by every evaluation script.
+- `metrics.py` (in `classical/`): pixel metrics used by every evaluation script in both folders.
 
-**Concrete control (DeepCrack)**. Set `CRACK_BASE` to the DeepCrack folder (`train_img/`, `train_lab/`, `test_img/`, `test_lab/`).
+**Concrete control (DeepCrack)**, in `concrete/`. Set `CRACK_BASE` to the DeepCrack folder (`train_img/`, `train_lab/`, `test_img/`, `test_lab/`).
 - `concrete_pipeline.py`: shows every stage on one image.
 - `concrete_evaluation.py`: union vs black-hat; the black-hat threshold is grid-searched on train and reported on test. Writes `concrete_per_image.csv`.
 - `concrete_rerun.py`: Frangi and Canny alone on test.
 - `concrete_wilcoxon_test.py`: black-hat vs union, Wilcoxon signed-rank (runs on the committed CSV).
 
-**Aircraft, pixel level against the 138 masks**
+**Aircraft, pixel level against the 138 masks**, in `aircraft/` (as are all aircraft scripts below)
 - `aircraft_evaluation.py`: every method vs the masks. Writes `aircraft_per_image.csv`.
 - `aircraft_wilcoxon_test.py`: per-burst Wilcoxon tests, e.g. union vs union + Stage 3 (runs on the committed CSV).
 - `oracle_box_cascade.py`: segmentation restricted to padded ground-truth crack boxes (a perfect detector). Writes `oracle_box_per_image.csv`.
@@ -69,8 +78,8 @@ light up under it. Statistics are per photo burst (30 bursts), because the 138 i
 
 ## Ground truth
 
-`aircraft_crack_gt_v1/` holds the 138 hand-traced crack annotations: per-image shapes
+`aircraft/aircraft_crack_gt_v1/` holds the 138 hand-traced crack annotations: per-image shapes
 (polygons and polylines), `index.csv` (original file, split, burst id, confidence note) and the
 tools that rebuild the masks. No image processing decided any pixel. The images and rendered
-masks are not committed; see [`aircraft_crack_gt_v1/README.md`](aircraft_crack_gt_v1/README.md)
+masks are not committed; see [`aircraft/aircraft_crack_gt_v1/README.md`](aircraft/aircraft_crack_gt_v1/README.md)
 for how to rebuild them.

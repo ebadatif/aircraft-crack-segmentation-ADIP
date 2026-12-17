@@ -24,6 +24,8 @@ Run:  python3 oracle_box_cascade.py
 """
 import glob, os, csv
 import numpy as np, cv2
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # shared metrics.py lives in classical/
 import metrics
 from aircraft_evaluation import (
     load_pair, burst_of, METHODS, IMG_DIR, INDEX_CSV, LONG_SIDE, TOLERANCE,

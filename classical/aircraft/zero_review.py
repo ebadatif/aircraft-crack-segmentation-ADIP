@@ -1,4 +1,6 @@
 import glob, os, shutil
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # shared metrics.py lives in classical/
 import metrics
 from aircraft_evaluation import load_pair, METHODS, IMG_DIR, TOLERANCE
 

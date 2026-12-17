@@ -25,6 +25,8 @@ import glob, statistics
 import numpy as np, cv2
 from skimage.filters import frangi, threshold_otsu, apply_hysteresis_threshold
 from skimage.morphology import remove_small_objects, closing, dilation, disk
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # shared metrics.py lives in classical/
 import metrics
 from aircraft_evaluation import load_pair, IMG_DIR, TOLERANCE
 
