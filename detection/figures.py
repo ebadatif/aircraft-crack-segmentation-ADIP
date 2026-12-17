@@ -14,6 +14,7 @@ import os
 from itertools import combinations
 import numpy as np
 import matplotlib
+import matplotlib.lines
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import evaluate as E
@@ -143,11 +144,10 @@ ax.scatter([], [], s=70, marker="s", facecolor="#8f8f8f", edgecolor="#8f8f8f", l
 ax.scatter([], [], s=70, marker="s", facecolor="white", edgecolor="#5c5c5c", linewidth=2, label="held out (YOLO26m, val)")
 ax.set_xlabel("Disagreement: share of crack boxes found by exactly one detector")
 ax.set_ylabel("Fusion gain over the better member (crack AP50)")
-ax.set_title("Fusion helps when the two detectors miss different cracks", loc="left")
 ax.grid(color="#e7e7e7", lw=0.8)
 ax.legend(loc="upper left", frameon=False, fontsize=8.5)
 plt.tight_layout()
-plt.savefig("figures/diversity_gain.png", dpi=200, bbox_inches="tight")
+plt.savefig("figures/diversity_gain.png", dpi=300, bbox_inches="tight")
 plt.savefig("figures/diversity_gain.pdf", bbox_inches="tight")
 plt.close()
 print("diversity_gain saved")
@@ -163,27 +163,31 @@ for k in [2, 3, 4]:
                     E.ap(E.match(gt, E.fuse([Pt[m] for m in combo]), CRACK)),
                     np.mean([(hv[x] != hv[y]).mean() for x, y in combinations(combo, 2)])))
 res.sort(key=lambda r: r[2])
-fig, ax = plt.subplots(figsize=(7.5, 5.2))
-size_color = {2: "#9ec5f4", 3: "#4a90e2", 4: "#1c4e8a"}
-ax.barh(range(len(res)), [r[2] for r in res], height=0.6, color=[size_color[r[1]] for r in res], edgecolor="white", linewidth=2)
+fig, ax = plt.subplots(figsize=(7.5, 5.0))
+size_color = {2: "#4a90e2", 3: "#1c4e8a", 4: "#0b0b0b"}
+size_marker = {2: "o", 3: "s", 4: "D"}
 for i, r in enumerate(res):
-    ax.text(r[2] + 0.002, i, "%.3f   (disagreement %.3f)" % (r[2], r[3]), va="center", fontsize=9, color="#0b0b0b")
+    ax.plot([0.70, r[2]], [i, i], color="#e7e7e7", lw=1.0, zorder=1)
+    ax.scatter(r[2], i, s=60, marker=size_marker[r[1]], color=size_color[r[1]], zorder=3)
+    ax.text(1.02, i, "%.3f" % r[2], transform=ax.get_yaxis_transform(), va="center", fontsize=9, color="#0b0b0b")
+    ax.text(1.12, i, "%.3f" % r[3], transform=ax.get_yaxis_transform(), va="center", fontsize=9, color="#5c5c5c")
+ax.text(1.02, len(res) - 0.2, "AP50", transform=ax.get_yaxis_transform(), fontsize=9, color="#0b0b0b", weight="bold")
+ax.text(1.12, len(res) - 0.2, "disagr.", transform=ax.get_yaxis_transform(), fontsize=9, color="#5c5c5c", weight="bold")
 ax.axvline(single, color="#8f8f8f", lw=1.2, ls="--", zorder=0)
-ax.text(single + 0.001, -0.9, "best single model (%.3f)" % single, fontsize=9, color="#5c5c5c")
+ax.text(single - 0.001, -0.95, "best single model (%.3f)" % single, fontsize=8.5, color="#5c5c5c", ha="right")
 ax.set_yticks(range(len(res)))
 ax.set_yticklabels([r[0] for r in res])
-ax.set_ylim(-1.3, len(res) - 0.5)
-ax.set_xlim(0.70, 0.83)
+ax.set_ylim(-1.4, len(res) + 0.2)
+ax.set_xlim(0.72, 0.785)
 ax.set_xlabel("Fused crack AP50 on test (VOC)")
-ax.set_title("More members do not help; a diverse pair does", loc="left")
-ax.legend(handles=[matplotlib.patches.Patch(color=size_color[k_], label="%d members" % k_) for k_ in [2, 3, 4]],
+ax.legend(handles=[matplotlib.lines.Line2D([], [], ls="", marker=size_marker[k_], color=size_color[k_], markersize=7, label="%d members" % k_) for k_ in [2, 3, 4]],
           loc="lower right", frameon=False, fontsize=9)
-ax.text(0, -0.16, "Y = YOLO26s, Yt = YOLO26s + TTA, Rm = RF-DETR-M, Rl = RF-DETR-L",
-        transform=ax.transAxes, fontsize=8.5, color="#5c5c5c")
-ax.grid(axis="x", color="#e7e7e7", lw=0.8)
+ax.grid(axis="x", color="#f0f0f0", lw=0.8)
 ax.set_axisbelow(True)
+for sp in ["top", "right"]:
+    ax.spines[sp].set_visible(False)
 plt.tight_layout()
-plt.savefig("figures/multi_member.png", dpi=200, bbox_inches="tight")
+plt.savefig("figures/multi_member.png", dpi=300, bbox_inches="tight")
 plt.savefig("figures/multi_member.pdf", bbox_inches="tight")
 plt.close()
 print("multi_member saved")

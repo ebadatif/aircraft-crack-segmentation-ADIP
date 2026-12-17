@@ -3,8 +3,9 @@
 Each image becomes [grayscale, Frangi ridge response, Canny edges] saved as a 3-channel PNG,
 labels copied unchanged (original labels, as in the paper), and YOLO26s is retrained with the
 Arm 0 recipe (150 epochs, imgsz 640, batch 16, seed 0, patience 30).
-Paper result: all-class mAP50 0.707 vs 0.690 (ultralytics validation), but crack AP50 drops
-0.751 -> 0.688 (-0.063); the only gain is on missing-head.
+Paper result (ultralytics validation, 631 images, against Arm 0 on the same split): crack AP50
+drops 0.731 -> 0.688 (-0.043), and dent, missing-head and paint-off also drop; all-class mAP50
+rises 0.692 -> 0.707 only through scratch (0.549 -> 0.723, 16 boxes).
 
 Run (from detection/):  python ablations/cue_stack.py
 Needs: innovation_hangar_v2/ (prepare_data.py), a GPU, pip install ultralytics scikit-image opencv-python

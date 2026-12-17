@@ -85,7 +85,7 @@ one of the two finds (at confidence >= 0.25). Gain is fused crack AP50 minus the
 | `wbf.py` | weighted boxes fusion instead of max fusion | 1:1 0.715 / 0.673 (all / crack) vs max 0.719 / 0.674; never best | CPU |
 | `proben.py` | ProbEn probabilistic fusion, Kalman box fusion | all-class 0.719 -> 0.671; Kalman 0.670 | CPU |
 | `cue_auc.py` | classical cues as a verifier of YOLO crack boxes | AUC about 0.50 in the uncertain band | GPU + images |
-| `cue_stack.py` | [gray, Frangi, Canny] as YOLO input channels | crack AP50 0.751 -> 0.688 (ultralytics val) | GPU + images |
+| `cue_stack.py` | [gray, Frangi, Canny] as YOLO input channels | crack AP50 0.731 -> 0.688 (ultralytics val, vs Arm 0 on the same split) | GPU + images |
 | `tuning.py` | 5 YOLO26s hyperparameter configurations | none beat the default | GPU + images |
 | `zeroshot.py` | OWLv2, Grounding DINO, YOLOE-26 zero-shot | near-zero AP; they localise but mislabel | GPU + images |
 
