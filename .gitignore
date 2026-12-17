@@ -11,6 +11,12 @@ __pycache__/
 aircraft-skin-defects-merged-final*/
 concrete-dataset/
 data/
+innovation_hangar_v2/
+ihv2/
+ihv2_original/
+ihv2_coco/
+ihv2_cue/
+cues/
 
 # Caches and generated outputs
 .pred_cache/
@@ -23,14 +29,15 @@ stage3_preview/
 *.zip
 
 # Local dataset images and generated training/review outputs
-aircraft_crack_gt_v1/images/
-aircraft_crack_gt_v1/labelme/
-aircraft_crack_gt_v1/masks/
-aircraft_crack_gt_v1/preview/
-/diagnose_overlays/
-/runs/
-/yolo_resplit/
-/zero_review/
+classical/aircraft_crack_gt_v1/images/
+classical/aircraft_crack_gt_v1/labelme/
+classical/aircraft_crack_gt_v1/masks/
+classical/aircraft_crack_gt_v1/preview/
+diagnose_overlays/
+runs/
+yolo_resplit/
+zero_review/
+detection/figures/
 
 # Course admin / private notes: not for the public repo
 ADIPProjectGuidelinesSheet.pdf
@@ -40,6 +47,7 @@ projnotes.md
 
 # Trained models / weights
 *.pt
+*.pth
 
 # Secrets (API keys etc.)
 .env
