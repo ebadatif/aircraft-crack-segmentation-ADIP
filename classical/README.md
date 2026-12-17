@@ -5,9 +5,10 @@ against hand-traced masks.
 
 ```
 classical/
-  metrics.py     shared by both folders
-  concrete/      DeepCrack control (run from inside: cd classical/concrete)
-  aircraft/      aircraft skin, the 138 masks (run from inside: cd classical/aircraft)
+  metrics.py      shared by concrete/ and aircraft/
+  concrete/       DeepCrack control (run from inside: cd classical/concrete)
+  aircraft/       aircraft skin, the 138 masks (run from inside: cd classical/aircraft)
+  ihv2_detector/  the same pipeline as a crack box detector on Innovation Hangar v2
 ```
 
 Run each script from inside its own folder: paths such as `aircraft_crack_gt_v1/` and the
@@ -75,6 +76,47 @@ light up under it. Statistics are per photo burst (30 bursts), because the 138 i
 **Aircraft, box level on the full dataset** (no masks)
 - `aircraft_box_eval.py`: per-image box recall and false-positive pixels for each method.
 - `aircraft_boxes.py`: boxes drawn around predicted cracks, matched to the dataset's crack boxes (run `aircraft_box_eval.py` first; both share a prediction cache).
+
+## Classical detector on Innovation Hangar v2 (`ihv2_detector/`)
+
+The pipeline turned into a crack detector with no training and no learned parameters, so it
+can be compared with the deep detectors in [`../detection/`](../detection/) on the same images.
+Images are resized to a long side of 1024 px, the union mask is optionally cleaned by Stage 3x,
+mask pixels are merged into groups by dilation, each group becomes a box, and each box is
+scored by a fixed evidence term (mean ridge response, local contrast, length, or their product)
+squashed into (0, 1]. Only crack is predicted.
+
+- `classical_arm.py`: `sweep`, `predict`, `eval` and `compare` commands.
+- `methods_all.py`: the Frangi, Canny and union pipelines. `stage3.py`: rivet and seam
+  suppression (`stage3`) and the extended version with a band rule and group filter (`stage3x`).
+  `methods_stage3.py`: the mask variants (`union`, `union+s3x`, ...) the arm can use.
+
+```bash
+cd classical/ihv2_detector
+# choose on validation: 6 mask variants x 3 merges x 3 paddings x 4 scores = 216 configurations
+python -W ignore classical_arm.py sweep   --root ../../detection/ihv2 --split val
+# the configuration chosen in the paper, run once on test
+python -W ignore classical_arm.py predict --root ../../detection/ihv2 --split test --method union+s3x --merge 20 --pad 0 --score ridge --out runs/classical_test.pkl
+# crack table against the deep detectors (same images, paired bootstrap, PR figure)
+python -W ignore classical_arm.py compare --root ../../detection/ihv2 --split test --classical runs/classical_test.pkl \
+    --arm "RF-DETR-L=../../detection/preds/test_preds.pkl::rfdetr_l" --arm "YOLO26s-TTA=../../detection/preds/test_preds.pkl::yolo26s_tta"
+```
+
+`--root` is the dataset made by `detection/prepare_data.py`. Paper results (the arm's
+configuration was frozen on validation and run once on test):
+
+| | validation | test |
+|---|---|---|
+| Crack AP50, VOC [95% CI] | 0.009 [0.002, 0.028] | 0.014 [0.002, 0.041] |
+| Precision / recall at best F1 | 0.089 / 0.046 | 0.164 / 0.054 |
+| Cracks hit (IoU >= 0.5) | 10.4% | 13.2% |
+| Cracks contained in a box | 33.8% | 38.9% |
+
+All 216 validation configurations score below 0.01, so no setting rescues the arm. It needs
+about 1.7 s per image on a CPU. Its VOC AP is identical to `detection/evaluate.py` (checked on
+the saved predictions of every deep detector); its 101-point AP samples the curve COCO-style
+and can differ from the ultralytics-style 101-point in `detection/` by up to 0.017, which is
+negligible at this AP.
 
 ## Ground truth
 

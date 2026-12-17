@@ -20,6 +20,7 @@ cues/
 
 # Caches and generated outputs
 .pred_cache/
+.classical_cache/
 out_aircraft/
 results_box/
 results_boxiou/
